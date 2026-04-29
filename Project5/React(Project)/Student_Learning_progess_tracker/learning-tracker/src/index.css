@@ -1,0 +1,35 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  width: 500px;
+  padding: 20px;
+  text-align: center;
+}
+
+button {
+  margin-left: 10px;
+  padding: 5px 10px;
+}
+
+input {
+  padding: 8px;
+}
+
+nav {
+  margin-bottom: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  margin: 10px;
+}
